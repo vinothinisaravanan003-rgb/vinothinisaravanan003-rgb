@@ -22,6 +22,7 @@ I'm a passionate fresher interested in software development and web technologies
 ## 🚀 Projects
 
 ### 1. Electricity Usage Analyzer
+- **GitHub:** [View Source Code](https://github.com/vinothinisaravanan003-rgb/electricity-test-123)
 - Developed a Django-based electricity usage tracking application.
 - Calculates daily and monthly electricity consumption.
 - Includes usage prediction and dashboard analytics.
