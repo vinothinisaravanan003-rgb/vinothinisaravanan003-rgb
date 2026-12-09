@@ -1,7 +1,7 @@
 
 # Hi, I'm Vinothini 👋
 
-### Aspiring Software Developer | B.Sc IT Graduate (2026)
+B.Sc IT Graduate | Aspiring Software Developer | Python | Django | HTML | CSS | JavaScript | SQL
 
 I'm a passionate fresher interested in software development and web technologies. I enjoy learning new technologies and building practical projects.
 
